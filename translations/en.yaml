@@ -1,0 +1,53 @@
+name: Gusyakov Ratmir
+location: Russia, Saint Petersburg
+
+education:
+  header: Education
+  institution: ITMO University
+  location: Russia, Saint Petersburg
+  dates: ["2022", "2026"]
+  degree: "Bachelor's Degree, Computer Systems and Technologies"
+
+work:
+  header: Work Experience
+  list:
+    - name: Mindskills
+      position: Backend Developer
+      dates: ["July 2022", "October 2023"]
+      bullets:
+        - "Tech-stack: Python, Django, PostgreSQL"
+        - "Developed and maintained the Mindskills mental arithmetic training platform (mindskills.ru)"
+        - "Implemented new features, maintained and improved legacy code, optimized performance, and performed refactoring"
+
+    - name: Yandex
+      position: Frontend Developer Intern, Nirvana Team
+      dates: ["June 2023", "September 2023"]
+      bullets:
+        - "Tech-stack: React, Lit HTML, Redux + Saga"
+        - "Developed a new service for creating image layers (similar to Docker)"
+        - "Most requested features had no detailed requirements, so the role also involved partial UI/UX design"
+
+    - name: YADRO
+      position: Software Developer, TATLIN.BACKUP Control Path Team
+      dates: ["July 2024", "July 2026"]
+      bullets:
+        - "Tech-stack: Go, internal CYP platform, T-RAID"
+        - "Developed Control Path systems for TATLIN.BACKUP storage solutions: machine resource management, configuration, and coordination"
+        - "Integrated fuzz testing into the development process to support FSTEC certification"
+        - "Performed a large-scale refactoring of the RAID management subsystem"
+
+projects:
+  header: Projects
+  list:
+    - name: JLamp
+      url: https://github.com/B0nBun/jlamp
+      desc: Dynamic data race detector for Java/JVM using the Pure Happens-Before algorithm and standard instrumentation mechanisms
+
+skills:
+  header: Skills
+  languages:
+    caption: Programming Languages
+    list: ["Go", "C", "JavaScript/TypeScript", "Java"]
+  technologies:
+    caption: Technologies
+    list: ["UNIX", "Linux", "Git", "Docker", "JVM", "Node", "SQL"]

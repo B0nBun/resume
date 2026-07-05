@@ -1,0 +1,7 @@
+{ 
+  // without extra args lsp complains about undefined sys.input keys
+  "tinymist.typstExtraArgs": [
+    "--input", "translation-file=../translations/ru.yaml",
+    "--input", "lang=ru"
+  ]
+}
